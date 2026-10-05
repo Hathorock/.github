@@ -4,7 +4,8 @@
 
 # Voice
 
-[<img src="https://github.com/jamiepine/voicebox/raw/main/.github/assets/icon-dark.webp" height=28/> Voicebox](https://github.com/jamiepine/voicebox)
+[<img src="https://github.com/jamiepine/voicebox/raw/main/.github/assets/icon-dark.webp" height=28/> Voicebox](https://github.com/jamiepine/voicebox)    
+[**ElevenLabs**](https://elevenlabs.io/app/home)
 
 # SUNO
 
