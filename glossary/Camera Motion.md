@@ -3,7 +3,7 @@ https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/ma
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=6AKe70SX8OM">
-    <img align="center" src="https://c.tenor.com/d-Ki-Y0envsAAAAC/i-make-this-look-good-will-smith.gif" />
+    <img align="center" src="https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/raw/main/templates/ACT01-BulletTimeOrbit/preview.gif" />
   </a>
   <br/>
   <i>You know what the difference is between you and me?</i>
