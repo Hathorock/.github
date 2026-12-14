@@ -2,11 +2,10 @@
 https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main
 
 ## Bullet-time orbit
-<img src="https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/raw/main/templates/ACT01-BulletTimeOrbit/preview.gif" />
-Time stops for this one moment: we walk round it while the world hangs.
+![](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/raw/main/templates/ACT01-BulletTimeOrbit/preview.gif)  Time stops for this one moment: we walk round it while the world hangs.
 
 ## Snorricam
-![](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/raw/main/templates/ACT02-Snorricam/preview.gif)
+![](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/raw/main/templates/ACT02-Snorricam/preview.gif)   
 We are strapped to them: they hold still and the world lurches; panic, flight, a body out of control.
 
 
