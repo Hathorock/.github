@@ -1,16 +1,9 @@
 # Camera Motion
 https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main
 
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=6AKe70SX8OM">
-    <img align="center" src="https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/raw/main/templates/ACT01-BulletTimeOrbit/preview.gif" />
-  </a>
-  <br/>
-  <i>You know what the difference is between you and me?</i>
-  <br/>
-  😎 <i>I make this look good.</i>
-</p>
-
+## Bullet-time orbit
+<img src="https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/raw/main/templates/ACT01-BulletTimeOrbit/preview.gif" />
+Time stops for this one moment: we walk round it while the world hangs.
 
   
 ## Chase
