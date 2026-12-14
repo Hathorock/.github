@@ -1,5 +1,18 @@
 # Camera Motion
 https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=6AKe70SX8OM">
+    <img align="center" src="https://c.tenor.com/d-Ki-Y0envsAAAAC/i-make-this-look-good-will-smith.gif" />
+  </a>
+  <br/>
+  <i>You know what the difference is between you and me?</i>
+  <br/>
+  😎 <i>I make this look good.</i>
+</p>
+
+
+  
 ## Chase
 A camera movement that follows a subject closely, often creating a sense of urgency or pursuit.
 
