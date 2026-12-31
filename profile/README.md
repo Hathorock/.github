@@ -2,6 +2,10 @@
 
 # [Songs](https://github.com/Hathorock/songs)
 
+# CC0
+
+https://www.si.edu/openaccess
+
 # Voice
 
 [<img src="https://github.com/jamiepine/voicebox/raw/main/.github/assets/icon-dark.webp" height=28/> Voicebox](https://github.com/jamiepine/voicebox)    
